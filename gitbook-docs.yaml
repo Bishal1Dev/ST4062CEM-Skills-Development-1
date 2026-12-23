@@ -1,11 +1,11 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: NxCTF
+  title: ST4062CEM Skills Development 1
   structure:
     - type: space
       key: space-1
-      title: NxCTF
-      path: nxctf
+      title: ST4062CEM Skills Development 1
+      path: skill
       default: true
       content:
         directory: ./
